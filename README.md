@@ -6,6 +6,8 @@
 
 ![Hotbar](docs/cover.jpg)
 
+![Hotbar, animated preview](docs/animation.webp)
+
 [Français plus bas](#français)
 
 Hotbar turns your website into an inventory. The menu is a nine-slot bar fixed at the bottom of the screen, and one wide window holds your news, shop items and top voters in slots.
@@ -50,6 +52,10 @@ Hotbar turns your website into an inventory. The menu is a nine-slot bar fixed a
 | ![Settings with live preview](docs/settings.jpg) **Settings with live preview** | ![On phones](docs/phone.jpg) **On phones** |
 | ![Six palettes](docs/palettes.jpg) **Six palettes** |   |
 
+## Rights
+
+**Copyright © 2026 Sliver91 - Limeris. All rights reserved.** See [LICENSE](LICENSE).
+
 ---
 
 # Français
@@ -88,6 +94,10 @@ Hotbar transforme votre site en inventaire. Le menu est une barre de neuf cases 
 - Anglais et français, tout se modifie depuis l'administration, sans coder
 - Seuls l'accueil, la mise en page et les éléments sont remplacés ; toutes les autres pages sont habillées en CSS
 - Les polices, les images et les scripts sont inclus dans le thème
+
+## Droits
+
+**Copyright © 2026 Sliver91 - Limeris. Tous droits réservés.** Voir [LICENSE](LICENSE).
 
 ---
 
