@@ -2,7 +2,7 @@
 
 **A theme for [Azuriom](https://azuriom.com)** · Limeris.fr by Sliver91 · [Discord](https://discord.gg/4kV8pgC3Ck) · [limeris.fr](https://limeris.fr)
 
-> **Coming soon on the Azuriom Market.** This repository is a showcase only: it contains no code and no download. Follow the news on [Discord](https://discord.gg/4kV8pgC3Ck).
+> **[Get it on the Azuriom Market](https://market.azuriom.com/resources/284)** · Free. This repository is a showcase only: it contains no code and no download. Follow the news on [Discord](https://discord.gg/4kV8pgC3Ck).
 
 ![Hotbar](docs/cover.jpg)
 
@@ -60,7 +60,7 @@ Hotbar turns your website into an inventory. The menu is a nine-slot bar fixed a
 
 # Français
 
-> **Prochainement sur le Market Azuriom.** Ce dépôt sert uniquement de vitrine : il ne contient ni code ni téléchargement. Suivez les nouveautés sur [Discord](https://discord.gg/4kV8pgC3Ck).
+> **[Le télécharger sur le Market Azuriom](https://market.azuriom.com/resources/284)** · Gratuit. Ce dépôt sert uniquement de vitrine : il ne contient ni code ni téléchargement. Suivez les nouveautés sur [Discord](https://discord.gg/4kV8pgC3Ck).
 
 Hotbar transforme votre site en inventaire. Le menu est une barre de neuf cases fixée en bas de l'écran, et une grande fenêtre range vos actualités, vos articles et vos meilleurs voteurs dans des cases.
 
